@@ -1,0 +1,1 @@
+# Designed for manufacture and assembly at JLCPCB
