@@ -36,7 +36,7 @@ Alternatively the board can be powered from a lab power supply via screw termina
 > :warning:**WARNING**
 > 
 > **There is no polarity protection on the terminal J1.** I didn't want a voltage drop of protective diode.
-> In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
+> > In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
 
 ## Pinout
 
@@ -48,7 +48,7 @@ All headers are meant to be soldered DIY, production files don't contain them.
 Please refer to [this folder](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/constraints_and_pin_description) to "MicroZed carrier JX pinout table" ([PDF](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed%20carrier%20JX%20pinout%20tables.pdf), [XLS](https://github.com/viktor-nikolov/MicroZed-carrier-board/raw/main/constraints_and_pin_description/MicroZed%20carrier%20JX%20pinout%20tables.xlsx)).
 The table provides list of all signals coming from the MicroZed via mezzanine connectors JX1 and JX2 and their mapping to pins on the board. The table also provides information about impedance of a trace (or differential pair) connecting given JX1/JX2 pin to the header (where applicable).
 
-[The master .xdc file of constraints](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for Vivado is provided , which is sorted and grouped according to numbering of pins on the board.
+[The master .xdc file of constraints](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for Vivado is provided, which is sorted and grouped according to numbering of pins on the board.
 
 > :warning:**WARNING**
 > 
