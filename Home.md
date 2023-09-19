@@ -33,7 +33,7 @@ When the board is connected to the power and the switch is in off position, PWR_
 
 Alternatively the board can be powered from a lab power supply via screw terminal J1. J1 is meant to be soldered DIY, production files don't contain it.
 
-> <code style="color : red">WARNING</code>
+> :warning:**WARNING**
 > There is no polarity protection on the terminal J1. I didn't want a voltage drop of protective diode.
 > 
 > In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
@@ -42,10 +42,29 @@ Alternatively the board can be powered from a lab power supply via screw termina
 
 ### Digital I/O pins
 
+Digital I/O pins are available on two big female headers J3 and J4 and on three PMOD headers. Both vertical and horizontal PMOD headers can be soldered on the board.
+All headers are meant to be soldered DIY, production files don't contain them.
+
+Please refer to [this folder](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/constraints_and_pin_description) to "MicroZed carrier JX pinout table" ([PDF](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed%20carrier%20JX%20pinout%20tables.pdf), [XLS](https://github.com/viktor-nikolov/MicroZed-carrier-board/raw/main/constraints_and_pin_description/MicroZed%20carrier%20JX%20pinout%20tables.xlsx)).
+The table provides list of all signals coming from the MicroZed via mezzanine connectors JX1 and JX2 and their mapping to pins on the board. The table also provides information about impedance of a trace (or differential pair) connecting given JX1/JX2 pin to the header (where applicable).
+
+[The master .xdc file of constraints](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for Vivado is provided , which is sorted and grouped according to numbering of pins on the board.
+
+> :warning:**WARNING**
+> Digital I/O connected to PMOD1 and PMOD2 is shifted to 5 V level and accepts 5 V input.
+
+All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
+
 ### LEDs and switches
+
+Four MicroZed digital pins are connected to two tactile switches and two yellow LEDs. See [MicroZed_carrier_board_constraints_master.xdc](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for definition of ports.
 
 ### 50 GHz oscillator
 
-## UART to USB
+Precise [50 GHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN50/C2920832) is connected to ZYNQ pin N18 (IO_L13P_T2_MRCC_34).
+
+[This screenshot](pictures/X1_50MHz_signal.png) from a scope shows oscillator signal (measured with MicroZed attached).
+
+### UART to USB
 
 ### Power and ground headers
