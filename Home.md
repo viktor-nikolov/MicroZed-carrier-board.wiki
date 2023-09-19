@@ -63,9 +63,9 @@ Four MicroZed digital pins are connected to two tactile switches and two yellow 
 
 Precise [50 GHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN50/C2920832) is connected to ZYNQ pin N18 (IO_L13P_T2_MRCC_34).
 
-[This screenshot](pictures/X1_50MHz_signal.png) from a scope shows oscillator signal (measured with MicroZed attached).
+This screenshot from a scope shows oscillator signal (measured with MicroZed attached):
 
-<img src="pictures/X1_50MHz_signal.png" title="" alt="" width="258">
+[<img src="pictures/X1_50MHz_signal.png" title="" alt="" width="258">](pictures/X1_50MHz_signal.png)
 
 ### UART to USB
 
