@@ -1,4 +1,4 @@
-
+![](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_with_MicroZed.jpg)
 
 # List of the carrier board features
 
