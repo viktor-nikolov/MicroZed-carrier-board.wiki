@@ -65,6 +65,8 @@ Precise [50 GHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN
 
 [This screenshot](pictures/X1_50MHz_signal.png) from a scope shows oscillator signal (measured with MicroZed attached).
 
+<img src="pictures/X1_50MHz_signal.png" title="" alt="" width="258">
+
 ### UART to USB
 
 ### Power and ground headers
