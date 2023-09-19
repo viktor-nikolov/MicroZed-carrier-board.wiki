@@ -24,6 +24,28 @@
 
 ## Powering the board
 
-## Which pin is which
+The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the board to operate.
 
-## UART to USBe
+When also micro-USB connector on the MicroZed is connected to a computer, both micro-USB connectors contribute to the current delivery for both MicroZed and the board.
+
+I put a power switch on the board.
+When the board is connected to the power and the switch is in off position, PWR_ENABLE signal of MicroZed is driven low and the MicroZed is shut down.
+
+Alternatively the board can be powered from a lab power supply via screw terminal J1. J1 is meant to be soldered DIY, production files don't contain it.
+
+> [!WARNING]
+> There is no polarity protection on the terminal J1. I didn't want a voltage drop of protective diode.
+> 
+> In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
+
+## Pinout
+
+### Digital I/O pins
+
+### LEDs and switches
+
+### 50 GHz oscillator
+
+## UART to USB
+
+### Power and ground headers
