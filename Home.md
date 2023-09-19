@@ -1,4 +1,4 @@
-# List of carrier board features
+# List of the carrier board features
 
 - 106 digital I/O pins exposed via female headers.
   
@@ -17,3 +17,11 @@
 - Power input via micro-USB connector or via screw terminal. On board power switch.
 
 - Compatible with both [MicroZed 7010](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z010-som-g-rev-h-3074457345644698173/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021) and [MicroZed 7020](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z020-som-g-rev-h-3074457345644698177/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021).
+
+# How to use
+
+## Powering the board
+
+## Which pin is which
+
+## UART to USB
