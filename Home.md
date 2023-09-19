@@ -1,11 +1,19 @@
-# Welcome to the MicroZed-carrier-board wiki!
-this is text
+# List of carrier board features
 
-## This is header 2
-this is text
+- 106 digital I/O pins exposed via female headers.
+  
+  - 16 I/O pins work on 5 V (exposed via two PMOD headers), rest of the pins work on 3.3 V
 
-### This is header 3
-this is text
+- 2 analog input pins XADC VP/VN
 
-#### This is header 4
-this is text
+- 2 LEDs
+
+- 2 push buttons
+
+- 50 MHz precision oscillator (intended as an external clock input to the FPGA Programmable Logic)
+
+- UART to USB on-board conversion chip with the micro-USB connector (intended to enable UART communication for the FPGA Programmable Logic)
+
+- Power input via micro-USB connector or via screw terminal. On board power switch.
+
+- Compatible with both [MicroZed 7010](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z010-som-g-rev-h-3074457345644698173/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021) and [MicroZed 7020](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z020-som-g-rev-h-3074457345644698177/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021).
