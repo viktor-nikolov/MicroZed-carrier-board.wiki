@@ -51,8 +51,8 @@ The table provides list of all signals coming from the MicroZed via mezzanine co
 
 [The master .xdc file of constraints](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for Vivado is provided , which is sorted and grouped according to numbering of pins on the board.
 
-> :warning:WARNING
-
+> :warning:**WARNING**
+>
 > Digital I/O connected to PMOD1 and PMOD2 is **shifted to 5 V level** and accepts 5 V input.
 
 All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
