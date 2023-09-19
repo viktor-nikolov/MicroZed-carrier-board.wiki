@@ -33,7 +33,7 @@ When the board is connected to the power and the switch is in off position, PWR_
 
 Alternatively the board can be powered from a lab power supply via screw terminal J1. J1 is meant to be soldered DIY, production files don't contain it.
 
-> **WARNING**
+> :warning:**WARNING**
 > 
 > **There is no polarity protection on the terminal J1.** I didn't want a voltage drop of protective diode.
 > 
@@ -51,7 +51,7 @@ The table provides list of all signals coming from the MicroZed via mezzanine co
 
 [The master .xdc file of constraints](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for Vivado is provided , which is sorted and grouped according to numbering of pins on the board.
 
-> **WARNING**
+> :warning:**WARNING**
 > Digital I/O connected to PMOD1 and PMOD2 is **shifted to 5 V level** and accepts 5 V input.
 
 All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
