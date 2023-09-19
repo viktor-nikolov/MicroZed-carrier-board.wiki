@@ -33,7 +33,7 @@ When the board is connected to the power and the switch is in off position, PWR_
 
 Alternatively the board can be powered from a lab power supply via screw terminal J1. J1 is meant to be soldered DIY, production files don't contain it.
 
-> **<code style="color : red">WARNING</code>**
+> <code style="color : red">WARNING</code>
 > There is no polarity protection on the terminal J1. I didn't want a voltage drop of protective diode.
 > 
 > In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
