@@ -35,9 +35,9 @@ Alternatively the board can be powered from a lab power supply via screw termina
 
 > :warning:**WARNING**
 > 
-> **There is no polarity protection on the terminal J1.** I didn't want a voltage drop of protective diode.
+> **There is no polarity protection on the terminal J1.** I didn't want a voltage drop of a protective diode.
 > 
-> In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
+> In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on its 5 V input. 
 
 ## Pinout
 
