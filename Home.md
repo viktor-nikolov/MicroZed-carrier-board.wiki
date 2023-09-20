@@ -2,7 +2,7 @@
 
 # List of the carrier board features
 
-- 106 digital I/O pins exposed via female headers.
+- 106 digital I/O pins exposed via female headers
   
   - 16 I/O pins work on 5 V (exposed via two PMOD headers), rest of the pins work on 3.3 V
 
@@ -24,7 +24,7 @@
 
 ## Powering the board
 
-The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the board to operate.
+The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the MicroZed + the board to operate.
 
 When also micro-USB connector on the MicroZed is connected to a computer, both micro-USB connectors contribute to the current delivery for both MicroZed and the board.
 
@@ -36,7 +36,8 @@ Alternatively the board can be powered from a lab power supply via screw termina
 > :warning:**WARNING**
 > 
 > **There is no polarity protection on the terminal J1.** I didn't want a voltage drop of protective diode.
-> > In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
+> 
+> In the case of wrong polarity components on the board will be damaged but the MicroZed will be safe. The MicroZed has a protective Schottky diode D9 on the 5 V input. 
 
 ## Pinout
 
