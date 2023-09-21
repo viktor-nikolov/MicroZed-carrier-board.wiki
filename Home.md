@@ -59,8 +59,6 @@ All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
 
 ### Analog input
 
-
-
 ### LEDs and switches
 
 Four MicroZed digital pins are connected to two tactile switches and two yellow LEDs. See [MicroZed_carrier_board_constraints_master.xdc](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for definition of ports.
@@ -97,3 +95,7 @@ Headers J2 and J7 provide ground.
 I soldered male headers on J7 and J7 and I'm using them for connecting ground leads of scope probes.
 
 ### Test points and test jumpers
+
+There are several test points on the board with the tested signal marked on the silkscreen.
+
+VIN, VCCIO and 50 MHz oscillator test point are intended to be used by [a scope probe with short wire ground lead](pictures/Wire_groud_lead_probe.jpg).
