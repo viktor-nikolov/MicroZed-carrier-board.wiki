@@ -98,4 +98,4 @@ I soldered male headers on J7 and J7 and I'm using them for connecting ground le
 
 There are several test points on the board with the tested signal marked on the silkscreen.
 
-VIN, VCCIO and 50 MHz oscillator test point are intended to be used by [a scope probe with short wire ground lead](pictures/Wire_groud_lead_probe.jpg).
+VIN, VCCIO and 50 MHz oscillator test points are intended to be used by [a scope probe with short wire ground lead](pictures/Wire_groud_lead_probe.jpg).
