@@ -71,6 +71,16 @@ This screenshot from a scope shows oscillator signal (measured with MicroZed att
 
 ### UART to USB
 
+In my project I'm often using UART to output data directly from the Programmable Logic using [AXI UART Lite IP](https://www.xilinx.com/products/intellectual-property/axi_uartlite.html).
+To make it easier I put USB to serial conversion chip on the board accessible via the UART Micro-USB connector (this connector doesn't provide any power to the board, just USB connection).
 
+**UART to USB how-to:**
+
+- TX signal of the AXI UART Lite IP needs to be connected to the ZYNQ pin U20 (named J3_33_UART_TX in [the master .xdc file](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc)).
+  RX signal should go to ZYNQ pin T20 (named J3_32_UART_RX in the master .xdc file).
+- Connect your computer to the board's UART Micro-USB connector. A new COM port should became available in the operating system. Connect a terminal program (e.g. [PuTTY](https://www.putty.org/)) to given COM port, set the COM port speed to match the speed configured on the AXI UART Lite IP.
+- My experience is that on Windows and Ubuntu no driver installation is needed. If you face a problem of missing driver, download the CH340 IC driver from [the CH340 IC manufacturer](https://www.wch-ic.com/downloads/CH341SER_ZIP.html).
+  - :warning: **WARNING:** On Ubuntu 22.04.1 (and other versions) a braille display driver is in conflict with CH340 USB serial (see discussion [here](https://stackoverflow.com/questions/70123431/why-would-ch341-uart-is-disconnected-from-ttyusb)). The issue is resolved by uninstalling BRLTTY by the command `sudo apt remove brltty`.
+- Activity of the board's serial output/input is indicated by yellow TX LED  and green RX led on the board.
 
 ### Power and ground headers
