@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/viktor-nikolov/MicroZed-carrier-board/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_with_MicroZed.jpg" title="" alt="" width="142">](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_with_MicroZed.jpg)  [<img src="https://raw.githubusercontent.com/viktor-nikolov/MicroZed-carrier-board/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_detail.jpg" title="" alt="" width="142">](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/pictures/Carrier_board_detail.jpg)
+[<img src="https://raw.githubusercontent.com/viktor-nikolov/MicroZed-carrier-board/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_with_MicroZed.jpg" title="" alt="" width="142">](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_with_MicroZed.jpg)  [<img src="https://raw.githubusercontent.com/viktor-nikolov/MicroZed-carrier-board/cbc53ab833aa328aa3051364141493cb9c02e633/pictures/Carrier_board_detail.jpg" title="" alt="" width="142">](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/pictures/Carrier_board_detail.jpg)  Other pictures are available [here](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/pictures).
 
 # List of the carrier board features
 
@@ -57,6 +57,10 @@ The table provides list of all signals coming from the MicroZed via mezzanine co
 
 All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
 
+### Analog input
+
+
+
 ### LEDs and switches
 
 Four MicroZed digital pins are connected to two tactile switches and two yellow LEDs. See [MicroZed_carrier_board_constraints_master.xdc](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for definition of ports.
@@ -84,3 +88,12 @@ To make it easier I put USB to serial conversion chip on the board accessible vi
 - Activity of the board's serial output/input is indicated by yellow TX LED  and green RX led on the board.
 
 ### Power and ground headers
+
+For powering components connected to the board with 5 V and 3.3 V female headers J5 and J7 can be used.
+
+The 5 V to 3.3 V regulator used on the board is specified for maximum current of 1.2 A (I tested it up to 1.2 A).
+
+Headers J2 and J7 provide ground.
+I soldered male headers on J7 and J7 and I'm using them for connecting ground leads of scope probes.
+
+### Test points and test jumpers
