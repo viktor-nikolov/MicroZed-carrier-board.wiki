@@ -54,7 +54,7 @@ The table provides list of all signals coming from the MicroZed via mezzanine co
 > :warning:**WARNING**
 > 
 > Digital I/O connected to PMOD1 and PMOD2 is **shifted to 5 V level** and accepts 5 V input.
-  [TI TXB0108](https://www.ti.com/product/TXB0108) voltage-level shifter is used. Rated throughput 100 Mbps. 
+> [TI TXB0108](https://www.ti.com/product/TXB0108) voltage-level shifter is used. Rated throughput 100 Mbps. 
 
 All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
 
