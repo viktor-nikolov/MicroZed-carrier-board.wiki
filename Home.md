@@ -61,6 +61,11 @@ All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
 
 ### Analog input
 
+ZYNQ dedicated analog input differential pair XADC VP/VN is connected to pins J3_46/J3_47.
+
+Please note that some auxiliary analog inputs \_ADxP\_ and \_ADxN\_ are not usable as analog inputs because I used them as digital I/O pins for LED1, SWITCH1, PMOD1, PMOD2 (there is a voltage level shifter between PMOD1/2  and ZYNQ).
+Consult JX2 pinout table in the folder [constraints_and_pin_description](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/constraints_and_pin_description) for details.
+
 ### LEDs and switches
 
 Four MicroZed digital pins are connected to two tactile switches and two yellow LEDs. See [MicroZed_carrier_board_constraints_master.xdc](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for definition of ports.
