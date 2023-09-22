@@ -54,7 +54,7 @@ The table provides list of all signals coming from the MicroZed via mezzanine co
 > :warning:**WARNING**
 > 
 > Digital I/O connected to PMOD1 and PMOD2 is **shifted to 5 V level** and accepts 5 V input.
->
+> 
 > [TI TXB0108](https://www.ti.com/product/TXB0108) voltage-level shifter is used. Rated throughput 100 Mbps. 
 
 All other digital I/O (PMOD3, J3, J4) is of 3.3 V (and is not 5 V tolerant).
@@ -107,6 +107,15 @@ VIN, VCCIO and 50 MHz oscillator test points are intended to be used by [a scope
 
 ### Test jumpers
 
-Normally the 3.3 V power rail is activated only when MicroZed is attached to the board and powered up. The signal VCCIO_EN from the MicroZed enables the 5 V to 3.3 V regulator on the board.
+**JP1 (3 V rail testing):**
 
-In order to test 3.3 V power rail without MicroZed attached the jumper JP1 can be shorted. 
+- Normally the 3.3 V power rail is activated only when MicroZed is attached to the board and powered up. The signal VCCIO_EN from the MicroZed enables the 5 V to 3.3 V regulator on the board during MicroZed power up sequence.
+
+- In order to test 3.3 V power rail without MicroZed attached the jumper JP1 can be shorted. This enables output of the 5 V to 3.3 V regulator.
+
+**JP2 (PUDC):**
+
+- JP2 configures pull-up during config (PUDC). See [Configuration Pin Definitions in the UG470](https://docs.xilinx.com/r/en-US/ug470_7Series_Config/Configuration-Pins?section=XREF_65898) for details.
+- When JP2 pins 1 and 2 are shorted, or no pins of JP2 are shorted (default setting), then PUDC_B is driven is high and internal pull-up resistors are disabled on each SelectIO pin during ZYNQ configuration. Therefore the SelectIO pins will be floating.
+- When JP2 pins 2 and 3 are shorted, then PUDC_B is driven low and internal pull-up resistors are enabled on each SelectIO pin during ZYNQ configuration.
+- 
