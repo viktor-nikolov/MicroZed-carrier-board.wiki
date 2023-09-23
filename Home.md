@@ -24,12 +24,14 @@
 
 ## Powering the board
 
-The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the MicroZed + the board to operate.
+The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5 V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the MicroZed + the board to operate.
 
 When also micro-USB connector on the MicroZed is connected to a computer, both micro-USB connectors contribute to the current delivery for both MicroZed and the board.
 
 I put a power switch on the board.
 When the board is connected to the power and the switch is in off position, PWR_ENABLE signal of MicroZed is driven low and the MicroZed is shut down.
+
+Green LEDs marked "LED 5V" and "LED 3.3V" indicate that respective power rails are powered up.
 
 Alternatively the board can be powered from a lab power supply via screw terminal J1. J1 is meant to be soldered DIY, production files don't contain it.
 
