@@ -26,7 +26,7 @@
 
 The default way to power the board is micro-USB connector CON1, which doesn't have any other function but 5 V power supply. Connecting power to CON1 (or terminal J1) is mandatory for the MicroZed + the board to operate.
 
-When also micro-USB connector on the MicroZed is connected to a computer, both micro-USB connectors contribute to the current delivery for both MicroZed and the board.
+When also micro-USB connector on the MicroZed is connected to a computer, the two micro-USB connectors contribute to the current delivery for both MicroZed and the board.
 
 I put a power switch on the board.
 When the board is connected to the power and the switch is in off position, PWR_ENABLE signal of MicroZed is driven low and the MicroZed is shut down.
@@ -114,7 +114,7 @@ VIN, VCCIO and 50 MHz oscillator test points are intended to be used by [a scope
 
 ### Test jumpers
 
-**JP1 (3 V rail testing):**
+**JP1 (3.3 V rail testing):**
 
 - Normally the 3.3 V power rail is activated only when MicroZed is attached to the board and powered up. The signal VCCIO_EN from the MicroZed enables the 5 V to 3.3 V regulator on the board during MicroZed power up sequence.
 
