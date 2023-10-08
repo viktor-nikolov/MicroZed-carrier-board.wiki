@@ -98,7 +98,6 @@ To make it easier I put USB to serial conversion chip on the board accessible vi
   - :warning: **WARNING:** On Ubuntu 22.04.1 (and other versions) a braille display driver is in conflict with CH340 USB serial (see discussion [here](https://stackoverflow.com/questions/70123431/why-would-ch341-uart-is-disconnected-from-ttyusb)). The issue is resolved by uninstalling BRLTTY by the command `sudo apt remove brltty`.
 - Activity of the board's serial output/input is indicated by yellow TX LED  and green RX led on the board.
 - I wrote a simple Verilog module [write_to_uart](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/board_demo_hw_and_sw/board_demo_MicroZed_7020_hw/board_demo_MicroZed_7020_hw.srcs/sources_1/new/write_to_uart.v) which connects to AXI UART Lite IP via AXI and exposes a simple interface for "printing" strings up to 16 characters long. See [the board demo project](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/board_demo_hw_and_sw) for example of use.
-- 
 
 ### Power and ground headers
 
