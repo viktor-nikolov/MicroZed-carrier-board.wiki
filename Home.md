@@ -86,7 +86,7 @@ This screenshot from a scope shows oscillator signal (measured with MicroZed att
 
 ### UART to USB
 
-In my project I'm often using UART to output data directly from the Programmable Logic using [AXI UART Lite IP](https://www.xilinx.com/products/intellectual-property/axi_uartlite.html).
+In my project I'm often using UART to output debug data directly from the Programmable Logic using [AXI UART Lite IP](https://www.xilinx.com/products/intellectual-property/axi_uartlite.html).
 To make it easier I put USB to serial conversion chip on the board accessible via the UART Micro-USB connector (this connector doesn't provide any power to the board, just USB connection).
 
 **UART to USB how-to:**
@@ -97,7 +97,8 @@ To make it easier I put USB to serial conversion chip on the board accessible vi
 - My experience is that on Windows and Ubuntu no driver installation is needed. If you face a problem of missing driver, download the CH340 IC driver from [the CH340 IC manufacturer](https://www.wch-ic.com/downloads/CH341SER_ZIP.html).
   - :warning: **WARNING:** On Ubuntu 22.04.1 (and other versions) a braille display driver is in conflict with CH340 USB serial (see discussion [here](https://stackoverflow.com/questions/70123431/why-would-ch341-uart-is-disconnected-from-ttyusb)). The issue is resolved by uninstalling BRLTTY by the command `sudo apt remove brltty`.
 - Activity of the board's serial output/input is indicated by yellow TX LED  and green RX led on the board.
-- I wrote simple Verilog module [write_to_uart](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/board_demo_hw_and_sw/board_demo_MicroZed_7020_hw/board_demo_MicroZed_7020_hw.srcs/sources_1/new/write_to_uart.v) which connects to AXI UART Lite IP via AXI and exposes a simple interface for "printing" strings up to 16 characters long. See [the board demo project](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/board_demo_hw_and_sw) for example of use.
+- I wrote a simple Verilog module [write_to_uart](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/board_demo_hw_and_sw/board_demo_MicroZed_7020_hw/board_demo_MicroZed_7020_hw.srcs/sources_1/new/write_to_uart.v) which connects to AXI UART Lite IP via AXI and exposes a simple interface for "printing" strings up to 16 characters long. See [the board demo project](https://github.com/viktor-nikolov/MicroZed-carrier-board/tree/main/board_demo_hw_and_sw) for example of use.
+- 
 
 ### Power and ground headers
 
