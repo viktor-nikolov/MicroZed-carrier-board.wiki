@@ -103,7 +103,7 @@ To make it easier, I put a USB to serial conversion chip on the board accessible
 
 Female headers J5 and J7 are available for powering components connected to the board with 5 V and 3.3 V.
 
-[The 5 V to 3.3 V regulator](https://www.ti.com/product/TPS62082) used on the board is rated for a maximum current of 1.2 A (I successfully tested it up to 1.2 A).
+The 5 V to 3.3 V regulator [TPS62082](https://www.ti.com/product/TPS62082) used on the board is rated for a maximum current of 1.2 A (I successfully tested it up to 1.2 A).
 
 Headers J2 and J7 provide ground.
 I soldered male headers on J2 and J7 and am using them to connect ground leads of scope probes.
