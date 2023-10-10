@@ -80,7 +80,7 @@ Precise [50 MHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN
 
 The motivation for having this oscillator is to test external clock input into the FPGA Programmable Logic.
 
-The oscillator can also be used as a clock input for the FPGA Processing Logic testing without the Zynq Processing System running. The Zynq PS clock signal FCLK_CLK0 outputs the 100 MHz clock only when an application runs in the PS. On the other hand, the carrier board's 50 MHz oscillator runs always.
+The oscillator can also be used as a clock input for the FPGA Programmable Logic testing without the Zynq Processing System running. The Zynq PS clock signal FCLK_CLK0 outputs the 100 MHz clock only when an application runs on the PS ARM cores. On the other hand, the carrier board's 50 MHz oscillator runs always.
 
 Nevertheless, the oscillator can be removed from the production files to save cost.
 
