@@ -74,11 +74,15 @@ Consult the JX2 pinout table in the folder [constraints_and_pin_description](htt
 
 Four MicroZed digital pins are connected to two tactile switches and two yellow LEDs. See [MicroZed_carrier_board_constraints_master.xdc](https://github.com/viktor-nikolov/MicroZed-carrier-board/blob/main/constraints_and_pin_description/MicroZed_carrier_board_constraints_master.xdc) for the definition of ports.
 
-### 50 GHz oscillator
+### 50 MHz oscillator
 
-Precise [50 GHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN50/C2920832) is connected to ZYNQ pin N18 (IO_L13P_T2_MRCC_34).
+Precise [50 MHz oscillator](https://jlcpcb.com/partdetail/Xtaltq-NT0503DH3I507BN50/C2920832) is connected to ZYNQ pin N18 (IO_L13P_T2_MRCC_34).
 
-The motivation for having the oscillator is to test external clock input into the PL. The oscillator can be removed from the production files to save cost.
+The motivation for having this oscillator is to test external clock input into the FPGA Programmable Logic.
+
+The oscillator can also be used as a clock input for the FPGA Processing Logic testing without the Zynq Processing System running. The Zynq PS clock signal FCLK_CLK0 outputs the 100 MHz clock only when an application runs in the PS. On the other hand, the carrier board's 50 MHz oscillator runs always.
+
+Nevertheless, the oscillator can be removed from the production files to save cost.
 
 This screenshot from a scope shows the oscillator signal (measured with MicroZed attached):
 
