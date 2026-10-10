@@ -20,7 +20,7 @@ Other pictures are available [here](https://github.com/viktor-nikolov/MicroZed-c
 
 - Power input via micro-USB connector or screw terminal. On board power switch.
 
-- Compatible with both [MicroZed 7010](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z010-som-g-rev-h-3074457345644698173/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021) and [MicroZed 7020](https://www.avnet.com/shop/us/products/avnet-engineering-services/aes-z7mb-7z020-som-g-rev-h-3074457345644698177/?INTCMP=AMER-ECOMM-AVNET-BOARDS-AVT-INT-WEB-MICROZED-PRODUCTS-08282021).
+- Compatible with both [MicroZed 7010](https://uk.farnell.com/avnet/aes-z7mb-7z010-som-i-g-rev-h/eval-board-zynq-7000-arm-cortex/dp/3788058) and [MicroZed 7020](https://uk.farnell.com/avnet/aes-z7mb-7z020-som-i-g-rev-h/eval-board-zynq-7000-arm-cortex/dp/3788060).
 
 # How to use
 
@@ -128,6 +128,6 @@ VIN, VCCIO and 50 MHz oscillator test points are intended to be used by [a scope
 
 **JP2 (PUDC):**
 
-- JP2 configures pull-up during config (PUDC). See [Configuration Pin Definitions in the UG470](https://docs.xilinx.com/r/en-US/ug470_7Series_Config/Configuration-Pins?section=XREF_65898) for details.
+- JP2 configures pull-up during config (FPGA pin PUDC_B). See [Configuration Pin Definitions in the UG470](https://docs.amd.com/pdf-viewer?file=https%3A%2F%2Fdocs.amd.com%2Fapi%2Fkhub%2Fdocuments%2FFOs3lXmlcWxBhTIFxVKyGA%2Fcontent%3FFt-Calling-App%3Dft%252Fturnkey-portal%26Ft-Calling-App-Version%3D5.3.59%26filename%3Dug470_7Series_Config.pdf#G5.343893) for details.
 - When JP2 pins 1 and 2 are shorted, or no pins of JP2 are shorted (default setting), PUDC_B is driven high, and internal pull-up resistors are disabled on each SelectIO pin during the ZYNQ configuration. Therefore, the SelectIO pins will be floating.
 - When JP2 pins 2 and 3 are shorted, PUDC_B is driven low, and internal pull-up resistors are enabled on each SelectIO pin during the ZYNQ configuration.
